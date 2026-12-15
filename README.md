@@ -27,7 +27,7 @@
 
 GitHub 웹에서: `img` 폴더 → **Add file → Upload files** → 파일 이름을 위와 같게 해서 올리기.
 
-tamra.jpg, ogam.jpg, daewon.jpg, namnyeok.jpg, daedae.jpg, hwanyeong.jpg는 가족이 보내 준 실제 식당 사진이에요.
+tamra.jpg, ogam.jpg, daewon.jpg, namnyeok.jpg, daedae.jpg, hwanyeong.jpg, hyangto.jpg는 가족이 보내 준 실제 식당 사진이에요.
 
 ## 장소 그림 → 사진으로 바꾸기
 장소 그림(svg)은 같은 이름의 사진을 올리면 사진으로 바뀌어요.
